@@ -52,7 +52,7 @@ Rivales De La Cruz Gean Martín
 
    ```properties
    spring.datasource.username=root
-   spring.datasource.password=numeral65@88
+   spring.datasource.password=TU_CONTRASENA
    ```
 
 4. **Iniciar MongoDB** en su puerto por defecto (`27017`). La base `biblioteca_mongo` y la colección `actividad_prestamos` se crean solas al guardar el primer registro.
