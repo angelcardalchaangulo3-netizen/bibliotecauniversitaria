@@ -1,0 +1,4 @@
+# Copia este archivo con el nombre application-local.properties y escribe tus datos.
+# application-local.properties NO se sube a GitHub.
+spring.datasource.username=root
+spring.datasource.password=TU_CONTRASENA
